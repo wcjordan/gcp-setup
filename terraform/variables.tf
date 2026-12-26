@@ -108,3 +108,51 @@ variable "jira_cloud_id" {
   description = "Jira Cloud ID"
   type        = string
 }
+
+variable "CLAUDE_ROUTINE_FIRE_URL_CHALK" {
+  default     = ""
+  description = ""
+  type        = string
+}
+
+variable "CLAUDE_ROUTINE_TOKEN_CHALK" {
+  default     = ""
+  description = ""
+  type        = string
+}
+
+variable "CLAUDE_ROUTINE_FIRE_URL_GCP_SETUP" {
+  default     = ""
+  description = ""
+  type        = string
+}
+
+variable "CLAUDE_ROUTINE_GCP_SETUP" {
+  default     = ""
+  description = ""
+  type        = string
+}
+
+variable "CLAUDE_ROUTINE_FIRE_URL_MINORDOMO" {
+  default     = ""
+  description = ""
+  type        = string
+}
+
+variable "CLAUDE_ROUTINE_MINORDOMO" {
+  default     = ""
+  description = ""
+  type        = string
+}
+
+variable "CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST" {
+  default     = ""
+  description = ""
+  type        = string
+}
+
+variable "CLAUDE_ROUTINE_NUMBER_QUEST" {
+  default     = ""
+  description = ""
+  type        = string
+}

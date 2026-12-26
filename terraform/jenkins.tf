@@ -173,6 +173,18 @@ controller:
     value: "${var.discord_webhook_url}"
   - name: claude_org_id
     value: "${var.claude_org_id}"
+  - name: CLAUDE_ROUTINE_FIRE_URL_CHALK
+    value: "${var.CLAUDE_ROUTINE_FIRE_URL_CHALK}"
+  - name: CLAUDE_ROUTINE_TOKEN_CHALK
+    value: "${var.CLAUDE_ROUTINE_TOKEN_CHALK}"
+  - name: CLAUDE_ROUTINE_FIRE_URL_GCP_SETUP
+    value: "${var.CLAUDE_ROUTINE_FIRE_URL_GCP_SETUP}"
+  - name: CLAUDE_ROUTINE_TOKEN_GCP_SETUP
+    value: "${var.CLAUDE_ROUTINE_TOKEN_GCP_SETUP}"
+  - name: CLAUDE_ROUTINE_TOKEN_MINORDOMO
+    value: "${var.CLAUDE_ROUTINE_TOKEN_MINORDOMO}"
+  - name: CLAUDE_ROUTINE_TOKEN_NUMBER_QUEST
+    value: "${var.CLAUDE_ROUTINE_TOKEN_NUMBER_QUEST}"
   ingress:
     annotations:
       kubernetes.io/ingress.global-static-ip-name: "${var.project_name}-jenkins-ip"
