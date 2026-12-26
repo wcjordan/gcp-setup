@@ -127,7 +127,7 @@ variable "CLAUDE_ROUTINE_FIRE_URL_GCP_SETUP" {
   type        = string
 }
 
-variable "CLAUDE_ROUTINE_GCP_SETUP" {
+variable "CLAUDE_ROUTINE_TOKEN_GCP_SETUP" {
   default     = ""
   description = ""
   type        = string
@@ -139,7 +139,7 @@ variable "CLAUDE_ROUTINE_FIRE_URL_MINORDOMO" {
   type        = string
 }
 
-variable "CLAUDE_ROUTINE_MINORDOMO" {
+variable "CLAUDE_ROUTINE_TOKEN_MINORDOMO" {
   default     = ""
   description = ""
   type        = string
@@ -151,7 +151,7 @@ variable "CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST" {
   type        = string
 }
 
-variable "CLAUDE_ROUTINE_NUMBER_QUEST" {
+variable "CLAUDE_ROUTINE_TOKEN_NUMBER_QUEST" {
   default     = ""
   description = ""
   type        = string
