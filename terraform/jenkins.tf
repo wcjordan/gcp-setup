@@ -262,8 +262,8 @@ controller:
                   id: "CLAUDE_ROUTINE_FIRE_URL_CHALK"
                   secret: $${CLAUDE_ROUTINE_FIRE_URL_CHALK}
               - string:
-                  id: "CLAUDE_ROUTINE_TOKEN_MINORDOMO"
-                  secret: $${CLAUDE_ROUTINE_TOKEN_MINORDOMO}
+                  id: "CLAUDE_ROUTINE_TOKEN_CHALK"
+                  secret: $${CLAUDE_ROUTINE_TOKEN_CHALK}
               - string:
                   id: "CLAUDE_ROUTINE_FIRE_URL_GCP_SETUP"
                   secret: $${CLAUDE_ROUTINE_FIRE_URL_GCP_SETUP}
