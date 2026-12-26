@@ -181,8 +181,12 @@ controller:
     value: "${var.CLAUDE_ROUTINE_FIRE_URL_GCP_SETUP}"
   - name: CLAUDE_ROUTINE_TOKEN_GCP_SETUP
     value: "${var.CLAUDE_ROUTINE_TOKEN_GCP_SETUP}"
+  - name: CLAUDE_ROUTINE_FIRE_URL_MINORDOMO
+    value: "${var.CLAUDE_ROUTINE_FIRE_URL_MINORDOMO}"
   - name: CLAUDE_ROUTINE_TOKEN_MINORDOMO
     value: "${var.CLAUDE_ROUTINE_TOKEN_MINORDOMO}"
+  - name: CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST
+    value: "${var.CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST}"
   - name: CLAUDE_ROUTINE_TOKEN_NUMBER_QUEST
     value: "${var.CLAUDE_ROUTINE_TOKEN_NUMBER_QUEST}"
   ingress:
@@ -254,6 +258,30 @@ controller:
               - string:
                   id: "claude-org-id"
                   secret: $${claude_org_id}
+              - string:
+                  id: "CLAUDE_ROUTINE_FIRE_URL_CHALK"
+                  secret: $${CLAUDE_ROUTINE_FIRE_URL_CHALK}
+              - string:
+                  id: "CLAUDE_ROUTINE_TOKEN_MINORDOMO"
+                  secret: $${CLAUDE_ROUTINE_TOKEN_MINORDOMO}
+              - string:
+                  id: "CLAUDE_ROUTINE_FIRE_URL_GCP_SETUP"
+                  secret: $${CLAUDE_ROUTINE_FIRE_URL_GCP_SETUP}
+              - string:
+                  id: "CLAUDE_ROUTINE_TOKEN_GCP_SETUP"
+                  secret: $${CLAUDE_ROUTINE_TOKEN_GCP_SETUP}
+              - string:
+                  id: "CLAUDE_ROUTINE_FIRE_URL_MINORDOMO"
+                  secret: $${CLAUDE_ROUTINE_FIRE_URL_MINORDOMO}
+              - string:
+                  id: "CLAUDE_ROUTINE_TOKEN_MINORDOMO"
+                  secret: $${CLAUDE_ROUTINE_TOKEN_MINORDOMO}
+              - string:
+                  id: "CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST"
+                  secret: $${CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST}
+              - string:
+                  id: "CLAUDE_ROUTINE_TOKEN_NUMBER_QUEST"
+                  secret: $${CLAUDE_ROUTINE_TOKEN_NUMBER_QUEST}
               - usernamePassword:
                   id: "jira-api-key"
                   username: "${var.jira_api_username}"
