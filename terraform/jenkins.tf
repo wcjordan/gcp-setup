@@ -185,6 +185,10 @@ controller:
     value: "${var.CLAUDE_ROUTINE_FIRE_URL_MINORDOMO}"
   - name: CLAUDE_ROUTINE_TOKEN_MINORDOMO
     value: "${var.CLAUDE_ROUTINE_TOKEN_MINORDOMO}"
+  - name: CLAUDE_ROUTINE_WORKER_FIRE_URL_MINORDOMO
+    value: "${var.CLAUDE_ROUTINE_WORKER_FIRE_URL_MINORDOMO}"
+  - name: CLAUDE_ROUTINE_WORKER_TOKEN_MINORDOMO
+    value: "${var.CLAUDE_ROUTINE_WORKER_TOKEN_MINORDOMO}"
   - name: CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST
     value: "${var.CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST}"
   - name: CLAUDE_ROUTINE_TOKEN_NUMBER_QUEST
@@ -276,6 +280,13 @@ controller:
               - string:
                   id: "CLAUDE_ROUTINE_TOKEN_MINORDOMO"
                   secret: $${CLAUDE_ROUTINE_TOKEN_MINORDOMO}
+              - string:
+                  id: "CLAUDE_ROUTINE_WORKER_FIRE_URL_MINORDOMO"
+                  secret: $${CLAUDE_ROUTINE_WORKER_FIRE_URL_MINORDOMO}
+              - string:
+                  id: "CLAUDE_ROUTINE_WORKER_TOKEN_MINORDOMO"
+                  secret: $${CLAUDE_ROUTINE_WORKER_TOKEN_MINORDOMO}
+
               - string:
                   id: "CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST"
                   secret: $${CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST}

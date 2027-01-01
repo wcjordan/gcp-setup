@@ -145,6 +145,18 @@ variable "CLAUDE_ROUTINE_TOKEN_MINORDOMO" {
   type        = string
 }
 
+variable "CLAUDE_ROUTINE_WORKER_FIRE_URL_MINORDOMO" {
+  default     = ""
+  description = ""
+  type        = string
+}
+
+variable "CLAUDE_ROUTINE_WORKER_TOKEN_MINORDOMO" {
+  default     = ""
+  description = ""
+  type        = string
+}
+
 variable "CLAUDE_ROUTINE_FIRE_URL_NUMBER_QUEST" {
   default     = ""
   description = ""
